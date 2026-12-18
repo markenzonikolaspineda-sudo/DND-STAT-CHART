@@ -105,7 +105,8 @@ input[type=number]{width:100%;padding:8px 6px;font:500 16px Barlow,sans-serif;co
     {n:'Power',a:0},{n:'Speed',a:60},{n:'Range',a:120},
     {n:'Durability',a:180},{n:'Precision',a:240},{n:'Potential',a:300}
   ];
-  var DEFAULT_COSTS=[0,1,2,3,4,5], DEFAULT_TOTAL=15;
+  // Progressive: each step up costs one more than the last (F→E 1, E→D 2, D→C 3, ...)
+  var DEFAULT_COSTS=[0,1,3,6,10,15], DEFAULT_TOTAL=15;
   var state={total:DEFAULT_TOTAL,costs:DEFAULT_COSTS.slice(),grade:[0,0,0,0,0,0]};
   var cur=[0,0,0,0,0,0], raf=null;
   var NS='http://www.w3.org/2000/svg';
